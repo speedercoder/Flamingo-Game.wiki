@@ -1,0 +1,2 @@
+Welcome to the Flamingo-Game wiki!
+This is a game where the player has to keep the flamingoes from losing their color by feeding them. The flamingoes like to eat algae, crustaceans, brine shrimp, diatoms, and aquatic plants.
